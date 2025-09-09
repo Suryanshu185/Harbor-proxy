@@ -140,6 +140,9 @@ The script automatically configures `/etc/docker/daemon.json` for insecure regis
 
 ## 🏗 Architecture
 
+<img width="3840" height="1332" alt="image" src="https://github.com/user-attachments/assets/a1f0a6b3-49da-43a2-9452-77dbd62dca22" />
+
+
 ```
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
 │   Docker Client │────│  Harbor Registry │────│   Docker Hub    │
